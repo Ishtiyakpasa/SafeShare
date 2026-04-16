@@ -13,6 +13,12 @@ return new class extends Migration
     {
         Schema::create('secrets', function (Blueprint $table) {
             $table->id();
+            $table->string('token')->unique();
+            $table->text('encrypted_secret');
+            $table->string('passphrase_hash')->nullable();
+            $table->boolean('is_one_time')->default(true);
+            $table->timestamp('expires_at')->nullable();
+            $table->timestamp('viewed_at')->nullable();
             $table->timestamps();
         });
     }
