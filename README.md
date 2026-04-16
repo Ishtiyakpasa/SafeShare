@@ -23,17 +23,17 @@ php artisan serve
 
 📸 Screenshots
 
-🏠 Create Secret
-<img src="path-or-url" alt="public/images/home.png" width="200" height="100">
+### 🏠 Create Secret
+![Home](https://raw.githubusercontent.com/Ishtiyakpasa/SafeShare/main/public/images/home.png)
 
-🔗 Generated Link Page
-<img src="path-or-url" alt="public/images/link-page.png" width="200" height="100">
+### 🔗 Generated Link Page
+![Link Page](https://raw.githubusercontent.com/Ishtiyakpasa/SafeShare/main/public/images/link-page.png)
 
-🔐 Password Protected Access
-<img src="path-or-url" alt="public/images/password-page.png" width="200" height="100">
+### 🔐 Password Protected Access
+![Password Page](https://raw.githubusercontent.com/Ishtiyakpasa/SafeShare/main/public/images/password-page.png)
 
-🔓 Secret View
-<img src="path-or-url" alt="public/images/result-page.png" width="200" height="100">
+### 🔓 Secret View
+![Result Page](https://raw.githubusercontent.com/Ishtiyakpasa/SafeShare/main/public/images/result-page.png)
 
 📄 License
 This project is open-sourced under the MIT License.
