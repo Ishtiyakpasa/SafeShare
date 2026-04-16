@@ -20,3 +20,27 @@ cp .env.example .env
 php artisan key:generate
 php artisan migrate
 php artisan serve
+
+📸 Screenshots
+
+🏠 Create Secret
+public/images/home.png
+
+
+
+🔗 Generated Link Page
+public/images/link-page.png
+
+
+
+🔐 Password Protected Access
+public/images/password-page.png
+
+
+
+🔓 Secret View
+public/images/result-page.png
+
+
+📄 License
+This project is open-sourced under the MIT License.
