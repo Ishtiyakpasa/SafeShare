@@ -35,7 +35,7 @@
         </div>
     </div>
 
-    <a href="/" class="btn btn-ghost" style="text-decoration:none;">
+    <a href="/" class="btn btn-ghost" style="text-decoration:none; width: 94%;">
         <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 5 5 12"/></svg>
         Share another secret
     </a>

@@ -6,10 +6,14 @@
 :root {
   --bg: #ffffff;
   --surface: #ffffff;
-  --surface2: #f8f9fa;
-  --border: rgba(0,0,0,0.06);
+  /* slightly darker surface2 for better contrast in light mode */
+  --surface2: #f3f4f6;
+  /* stronger border color in light mode for better visibility */
+  --border: rgba(11,17,32,0.08);
+  /* primary text (kept dark) */
   --text: #0b1220;
-  --text-muted: #6c757d;
+  /* make muted text a bit darker for legibility */
+  --text-muted: #57606a;
   --accent: #0d6efd;
   --accent2: #6f42c1;
   --danger: #dc3545;
